@@ -1,0 +1,33 @@
+test_2000_ceiling_no_2001st_launch (test_dual_target.DockingTests) ... ok
+test_batch_interface_preserves_both_raw_target_scores (test_dual_target.DockingTests) ... ok
+test_conversion_failure_consumes_no_docking (test_dual_target.DockingTests) ... ok
+test_evaluator_full_cache_and_retry_cap (test_dual_target.DockingTests) ... ok
+test_expired_deadline_never_starts_process (test_dual_target.DockingTests) ... ok
+test_failure_first_target_can_recover_from_second_cache (test_dual_target.DockingTests) ... ok
+test_last_single_call_never_fakes_complete_pair (test_dual_target.DockingTests) ... ok
+test_launch_failure_and_parse_failure_accounted (test_dual_target.DockingTests) ... ok
+test_partial_retry_reuses_success_and_ligand (test_dual_target.DockingTests) ... ok
+test_per_target_cap (test_dual_target.DockingTests) ... ok
+test_per_target_cap_does_not_block_completing_cached_pair (test_dual_target.DockingTests) ... ok
+test_prepare_once_two_targets_same_geometry (test_dual_target.DockingTests) ... ok
+test_identity_ignores_seeds_but_not_budget_target_or_model (test_dual_target.ReportingTests) ... ok
+test_raw_mean_ranking_keeps_both_target_columns (test_dual_target.ReportingTests) ... ok
+test_single_target_ok_record_is_rejected_in_postprocessing (test_dual_target.ReportingTests) ... ok
+test_cliff_cancellation_uses_mean_not_first_target (test_dual_target.ScoringTests) ... ok
+test_configuration_and_seed_packages (test_dual_target.ScoringTests) ... ok
+test_duplicate_does_not_rewrite_six_dimensional_archive (test_dual_target.ScoringTests) ... ok
+test_official_sa_and_frozen_assets (test_dual_target.ScoringTests) ... ok
+test_pareto_keeps_target_tradeoff_at_equal_mean (test_dual_target.ScoringTests) ... ok
+test_partial_nonfinite_and_mislabeled_pairs_rejected (test_dual_target.ScoringTests) ... ok
+test_second_target_improvement_changes_acr_and_memory (test_dual_target.ScoringTests) ... ok
+test_six_dimensions_and_mean_before_nonlinear_clip (test_dual_target.ScoringTests) ... ok
+test_closed_state_roundtrip (test_dual_target.SearchTests) ... ok
+test_full_pair_at_exact_budget_is_scored (test_dual_target.SearchTests) ... ok
+test_partial_pair_never_enters_archive (test_dual_target.SearchTests) ... ok
+test_persistent_failure_stops_after_bounded_retries (test_dual_target.SearchTests) ... ok
+test_terminal_path_closes_instead_of_1000_cache_repeats (test_dual_target.SearchTests) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.324s
+
+OK

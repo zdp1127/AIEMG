@@ -1,0 +1,187 @@
+{
+  "algorithm_version": "2026.10.25-dual-mean-raw-v1",
+  "objectives": [
+    "docking_EGFR",
+    "docking_HER2",
+    "QED",
+    "IER_affine",
+    "SA",
+    "ACS"
+  ],
+  "integrated_docking": "mean_raw_EGFR_HER2_then_transform",
+  "targets": [
+    {
+      "name": "EGFR",
+      "pdb_id": "1M17",
+      "receptor_sha256": "4e85bd99c187d258c6def1d13813d63aebd466192a018e1dc6d4a73349f32eee",
+      "pocket_sha256": "a1ae0ad96338638925e49d3cfaca8eacb98f4bef4d8bbe52eddd28266919509a"
+    },
+    {
+      "name": "HER2",
+      "pdb_id": "3PP0",
+      "receptor_sha256": "be48540b5b46a69465aab9bb8b2f354fd4046741ec4d548834b56a89432dcb9d",
+      "pocket_sha256": "a580e09f050019a106824a521081bc951a1898a2989829e13fe7a49c88ceb0e7"
+    }
+  ],
+  "tests": {
+    "passed": true,
+    "total": 28,
+    "skipped": 0,
+    "interpreter": "C:\\Users\\19245\\.conda\\envs\\py37\\python.exe",
+    "docking": "mock process launches",
+    "model": "mock model predictions",
+    "chemistry": "real RDKit for fingerprints/SA/canonicalization/postprocessing",
+    "hypervolume": "exact reference implementation; production pygmo not run"
+  },
+  "syntax_checked_files": [
+    "analyze/__init__.py",
+    "analyze/evaluate_benchmarks.py",
+    "ligand_design/__init__.py",
+    "ligand_design/activity_cliff.py",
+    "ligand_design/add_node_type.py",
+    "ligand_design/chemistry.py",
+    "ligand_design/docking.py",
+    "ligand_design/dual_docking.py",
+    "ligand_design/dual_protocol.py",
+    "ligand_design/ier_evaluator.py",
+    "ligand_design/load_model.py",
+    "ligand_design/make_smile.py",
+    "ligand_design/mcts_ligand.py",
+    "ligand_design/sascorer.py",
+    "ligand_design/search_core.py",
+    "run_dual.py",
+    "tests/test_dual_target.py",
+    "validate_environment.py"
+  ],
+  "source_files_unchanged": {
+    "ligand_design\\__init__.py": true,
+    "ligand_design\\search_core.py": true,
+    "ligand_design\\chemistry.py": true,
+    "ligand_design\\sascorer.py": true,
+    "ligand_design\\fpscores.pkl.gz": true,
+    "ligand_design\\etoxpred_best_model.joblib": true,
+    "ligand_design\\ier_evaluator.py": true,
+    "ligand_design\\activity_cliff.py": true,
+    "ligand_design\\docking.py": true,
+    "ligand_design\\add_node_type.py": true,
+    "ligand_design\\load_model.py": true,
+    "ligand_design\\make_smile.py": true,
+    "ligand_design\\mcts_ligand.py": true,
+    "model3\\model_AIEMG.h5": true,
+    "model3\\model.json": true,
+    "model3\\vocab.json": true,
+    "model3\\vocab_meta.json": true,
+    "analyze\\__init__.py": true,
+    "analyze\\evaluate_benchmarks.py": true,
+    "template_for_data\\input\\EGFR.pdbqt": true,
+    "template_for_data\\input\\EGFR_vina_config.txt": true,
+    "template_for_data\\input\\HER2_3PP0.pdbqt": true,
+    "template_for_data\\input\\HER2_vina_config.txt": true
+  },
+  "original_aiemg_all_reviewed_sources_unchanged": {
+    "2026.10.10版本\\ligand_design\\__init__.py": true,
+    "2026.10.10版本\\ligand_design\\activity_cliff.py": true,
+    "2026.10.10版本\\ligand_design\\add_node_type.py": true,
+    "2026.10.10版本\\ligand_design\\chemistry.py": true,
+    "2026.10.10版本\\ligand_design\\docking.py": true,
+    "2026.10.10版本\\ligand_design\\ier_evaluator.py": true,
+    "2026.10.10版本\\ligand_design\\load_model.py": true,
+    "2026.10.10版本\\ligand_design\\make_smile.py": true,
+    "2026.10.10版本\\ligand_design\\mcts_ligand.py": true,
+    "2026.10.10版本\\ligand_design\\sascorer.py": true,
+    "2026.10.10版本\\ligand_design\\search_core.py": true,
+    "2026.10.10版本\\ligand_design\\SeterrIO.py": true,
+    "2026.10.10版本\\analyze\\__init__.py": true,
+    "2026.10.10版本\\analyze\\evaluate_benchmarks.py": true,
+    "2026.10.10版本\\train_RNN\\make_smile.py": true,
+    "2026.10.10版本\\train_RNN\\train_RNN.py": true
+  },
+  "configurations": {
+    "python_config.json": {
+      "sha256": "32a75111da279ace1ed905b4379b52cf2265260217e964e9a97b7d2a8cb2551c",
+      "budget": 2000,
+      "seed": 42
+    },
+    "python_config.seed123.json": {
+      "sha256": "c30ff151b9e52e98eb476a38844e276033223dd0f3240f4e6cb607dc4763bd8c",
+      "budget": 2000,
+      "seed": 123
+    },
+    "python_config.seed333.json": {
+      "sha256": "a4f776491c4d9fd1fc254c26f594347311651ccb5f6f9b7dcfe18d04baeb51aa",
+      "budget": 2000,
+      "seed": 333
+    },
+    "python_config.seed42.json": {
+      "sha256": "32a75111da279ace1ed905b4379b52cf2265260217e964e9a97b7d2a8cb2551c",
+      "budget": 2000,
+      "seed": 42
+    },
+    "python_config.seed999.json": {
+      "sha256": "f918c5e306b7bbdf268bf8008b8149f0a62e6cf489f4eddb68464f128732a1f6",
+      "budget": 2000,
+      "seed": 999
+    },
+    "python_config.smoke.json": {
+      "sha256": "27badba7e26f7d9ce05740145554a21450244d4818964e3ffb6ab75b3318a065",
+      "budget": 4,
+      "seed": 42
+    },
+    "python_config.total2000.json": {
+      "sha256": "32a75111da279ace1ed905b4379b52cf2265260217e964e9a97b7d2a8cb2551c",
+      "budget": 2000,
+      "seed": 42
+    }
+  },
+  "source_sha256": {
+    "analyze/__init__.py": "f33f1ea01f137d53cf939b46382d953f93b818bb0c2834b5a4cdeaa7b4390948",
+    "analyze/evaluate_benchmarks.py": "131653071144c25df4295168dfbfbbf04f87e84d7fec6f4e950bfa294aa8b01d",
+    "ligand_design/__init__.py": "574c8f24156a37f1bfa91e0530aa33dc3bcd50ae37806b8c468fdbdf5e95e95a",
+    "ligand_design/activity_cliff.py": "30331f6baf502f400d4a1716a46445a778b4efc3ed6322a4b4376fe04ceae837",
+    "ligand_design/add_node_type.py": "e3ebf899d718db432d86ae0afd028a70f71dbecc72b4f439bfd0458c6f0f6bb4",
+    "ligand_design/chemistry.py": "f99f989ca68a669f9a7612bb80f854c96167a78be480a9c28144eca94b437eed",
+    "ligand_design/docking.py": "76ada4119a78e513dec913934bc6884199e38c9d4077f65f488c6ee776b38159",
+    "ligand_design/dual_docking.py": "623e795e82c07350969fc4cdb49eefc756b976b5787e46c43678d7a2442df275",
+    "ligand_design/dual_protocol.py": "a9e2ee77e28335381f62d5aa8fda6fd9f6df7cbcad8a0770d577d713add0f63f",
+    "ligand_design/ier_evaluator.py": "a93d02547d05137dcdda49fa7f35826461eb0a268695ba2869b473767bff5920",
+    "ligand_design/load_model.py": "a131871ca2b947c1a899ad66182973b6edb5b7f210f4fce7df2c2a19acb635ac",
+    "ligand_design/make_smile.py": "a4814f399564e866bd5615daa06c683ef39e5690ad3dd949d355d196f3b52d19",
+    "ligand_design/mcts_ligand.py": "dfc537fdeec1ccf7426987c54f8c9d93e7594dc9505c521507222ebb7e5b1108",
+    "ligand_design/sascorer.py": "5c832d41f1aaa56b1ab6d75e6eeae1f0782b493110a0d59e36271222ebe3b73f",
+    "ligand_design/search_core.py": "8993a74cde64bc2578b0a997bd2333325278d277945530fd31445e75968ce7a6",
+    "run_dual.py": "43e99c0c0d7b7c8da71a67b99b7f3fb9ab2e2b62887872969901b55fa1412028",
+    "tests/test_dual_target.py": "ae0cba551226e6fd29981c7e622dcc1146a3d6722a189990a7f28df11f02a44f",
+    "validate_environment.py": "cbf85ddf54205bf1a328541e0c9990d92b38749bd7705a61131b66bdcfd2ae69"
+  },
+  "assets_sha256": {
+    "model3/model.json": "34e7c323bef2c02772547295dcafac96ed244541f7b76545d4dc5471efbeb499",
+    "model3/model_AIEMG.h5": "c48c8821f08be35d925d8fd87ec038ccda7f4cf3f5654e93da4c8068a0c479a3",
+    "model3/vocab.json": "c0f5328261b552979d0afca5c5b7d000489ed81447f369d2fbb7655809c1439b",
+    "model3/vocab_meta.json": "91cf605fc765b99bc44193ac56ecfabf6e803ddef0cff010234dd2d8d457d3a7",
+    "template_for_data/input/EGFR.pdbqt": "4e85bd99c187d258c6def1d13813d63aebd466192a018e1dc6d4a73349f32eee",
+    "template_for_data/input/EGFR_vina_config.txt": "a1ae0ad96338638925e49d3cfaca8eacb98f4bef4d8bbe52eddd28266919509a",
+    "template_for_data/input/HER2_3PP0.pdbqt": "be48540b5b46a69465aab9bb8b2f354fd4046741ec4d548834b56a89432dcb9d",
+    "template_for_data/input/HER2_vina_config.txt": "a580e09f050019a106824a521081bc951a1898a2989829e13fe7a49c88ceb0e7",
+    "template_for_data/input/python_config.json": "32a75111da279ace1ed905b4379b52cf2265260217e964e9a97b7d2a8cb2551c",
+    "template_for_data/input/python_config.seed123.json": "c30ff151b9e52e98eb476a38844e276033223dd0f3240f4e6cb607dc4763bd8c",
+    "template_for_data/input/python_config.seed333.json": "a4f776491c4d9fd1fc254c26f594347311651ccb5f6f9b7dcfe18d04baeb51aa",
+    "template_for_data/input/python_config.seed42.json": "32a75111da279ace1ed905b4379b52cf2265260217e964e9a97b7d2a8cb2551c",
+    "template_for_data/input/python_config.seed999.json": "f918c5e306b7bbdf268bf8008b8149f0a62e6cf489f4eddb68464f128732a1f6",
+    "template_for_data/input/python_config.smoke.json": "27badba7e26f7d9ce05740145554a21450244d4818964e3ffb6ab75b3318a065",
+    "template_for_data/input/python_config.total2000.json": "32a75111da279ace1ed905b4379b52cf2265260217e964e9a97b7d2a8cb2551c",
+    "ligand_design/fpscores.pkl.gz": "10dcef9340c873e7b987924461b0af5365eb8dd96be607203debe8ddf80c1e73",
+    "ligand_design/etoxpred_best_model.joblib": "792cce50db528a20c9769842a0efac26aa9a77e5e04ba76819ee500a78d29566",
+    "ligand_design/sascorer.py": "5c832d41f1aaa56b1ab6d75e6eeae1f0782b493110a0d59e36271222ebe3b73f"
+  },
+  "actual_docking_calls": 0,
+  "formal_experiments_run": false,
+  "environment_ready": false,
+  "production_end_to_end_verified": false,
+  "environment_limitations": {
+    "networkx": "No module named 'networkx'",
+    "tensorflow": "No module named 'tensorflow'",
+    "keras": "No module named 'keras'",
+    "pygmo": "No module named 'pygmo'",
+    "h5py": "No module named 'h5py'"
+  }
+}
