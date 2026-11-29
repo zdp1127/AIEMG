@@ -1,0 +1,24 @@
+{
+  "python": "3.7.16",
+  "rdkit": "2020.09.1",
+  "numpy": "1.21.5",
+  "generated_unique": 9516,
+  "reference_unique": 249456,
+  "features": [
+    "mw",
+    "logp",
+    "tpsa",
+    "hbd",
+    "hba",
+    "rotb",
+    "rings",
+    "fsp3",
+    "formal_charge"
+  ],
+  "fingerprint": {
+    "radius": 2,
+    "nBits": 2048,
+    "useChirality": false
+  },
+  "standardization": "canonical isomeric SMILES; retain charge, salts, tautomers; require roundtrip parseability"
+}

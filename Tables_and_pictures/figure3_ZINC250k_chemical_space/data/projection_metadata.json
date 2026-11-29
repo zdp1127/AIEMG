@@ -1,0 +1,53 @@
+{
+  "reference_fit": "all canonical-unique clean ZINC molecules; no generated molecules in fit",
+  "n_zinc": 249456,
+  "n_aiemg": 9516,
+  "method": "exact centered PCA via covariance eigendecomposition",
+  "fingerprint_pca_variance": [
+    0.027103810722715716,
+    0.019704720949166893,
+    0.017486289303131272,
+    0.015563222400715188,
+    0.013715432215845655,
+    0.013308756698244755,
+    0.011753604239981088,
+    0.010922635435619645,
+    0.010167586986519619,
+    0.009844918101817523,
+    0.009627403674168778,
+    0.008803774339897636,
+    0.008293292929524756,
+    0.008073537663041513,
+    0.007436906696686814,
+    0.007354898141172432,
+    0.0071300469434335744,
+    0.006718154730480449,
+    0.006538802189613101,
+    0.00635276843157158
+  ],
+  "descriptor_pca_variance": [
+    0.3584663784393445,
+    0.2101189738619339,
+    0.13424741341311883,
+    0.1125341752503119,
+    0.10032253563425679,
+    0.04089878796744403,
+    0.027210707245569905,
+    0.016201028188019925
+  ],
+  "descriptors": [
+    "mw",
+    "logp",
+    "tpsa",
+    "hbd",
+    "hba",
+    "rotb",
+    "rings",
+    "fsp3"
+  ],
+  "standardization": "fingerprints centered only; descriptors centered and scaled using ZINC statistics",
+  "nearest_neighbors": "exhaustive Morgan Tanimoto using inverted bit index over every unique ZINC reference; no approximate search",
+  "nearest_neighbor_seconds": 158.3086154460907,
+  "python": "3.7.16",
+  "scipy": "1.7.3"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "figure": "FigCS1_all_generated_vs_ZINC250k",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "fonts": [
+      "Times New Roman"
+    ]
+  },
+  {
+    "figure": "FigSCS1_each_seed_vs_ZINC250k",
+    "pixels": [
+      4320,
+      3480
+    ],
+    "fonts": [
+      "Times New Roman"
+    ]
+  },
+  {
+    "figure": "FigSCS2_density_similarity_novelty",
+    "pixels": [
+      4320,
+      3600
+    ],
+    "fonts": [
+      "Times New Roman"
+    ]
+  }
+]

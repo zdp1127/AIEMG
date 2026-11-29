@@ -1,0 +1,11 @@
+{
+  "all_molecules_projected": true,
+  "no_sampling": true,
+  "pca_reference_scores_centered": true,
+  "pca_projected_variance_matches_eigenvalues": true,
+  "components_orthonormal": true,
+  "exact_smiles_matches_have_unit_tanimoto": true,
+  "inverted_index_vs_rdkit_max_error": 0.0,
+  "n_zinc": 249456,
+  "n_aiemg": 9516
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "seed": 42,
+    "unique_valid_molecules": 2366,
+    "status_counts": {
+      "ok": 1952,
+      "toxicity_filtered": 346,
+      "invalid_smiles": 651,
+      "process_error": 48,
+      "ring_filtered": 16,
+      "incomplete_sequence": 1
+    },
+    "total_records": 3014,
+    "included_records": 2367,
+    "unparseable_smiles": 646,
+    "missing_sequence": 1
+  },
+  {
+    "seed": 123,
+    "unique_valid_molecules": 2247,
+    "status_counts": {
+      "ok": 1968,
+      "invalid_smiles": 628,
+      "toxicity_filtered": 233,
+      "ring_filtered": 13,
+      "process_error": 33,
+      "property_error": 1,
+      "incomplete_sequence": 1
+    },
+    "total_records": 2877,
+    "included_records": 2248,
+    "unparseable_smiles": 628,
+    "missing_sequence": 1
+  },
+  {
+    "seed": 333,
+    "unique_valid_molecules": 2548,
+    "status_counts": {
+      "ok": 1956,
+      "toxicity_filtered": 518,
+      "invalid_smiles": 636,
+      "ring_filtered": 31,
+      "process_error": 44,
+      "conversion_timeout": 1,
+      "incomplete_sequence": 2
+    },
+    "total_records": 3188,
+    "included_records": 2550,
+    "unparseable_smiles": 636,
+    "missing_sequence": 2
+  },
+  {
+    "seed": 999,
+    "unique_valid_molecules": 2356,
+    "status_counts": {
+      "ok": 1951,
+      "toxicity_filtered": 330,
+      "invalid_smiles": 503,
+      "ring_filtered": 29,
+      "process_error": 51,
+      "incomplete_sequence": 3,
+      "conversion_timeout": 1
+    },
+    "total_records": 2868,
+    "included_records": 2362,
+    "unparseable_smiles": 503,
+    "missing_sequence": 3
+  }
+]

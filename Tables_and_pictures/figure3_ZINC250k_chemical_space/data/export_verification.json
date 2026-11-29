@@ -1,0 +1,115 @@
+{
+  "images": [
+    {
+      "file": "FigCS1_all_generated_vs_ZINC250k.png",
+      "pixels": [
+        4320,
+        2160
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "file": "FigCS1_all_generated_vs_ZINC250k.tiff",
+      "pixels": [
+        4320,
+        2160
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "file": "FigSCS1_each_seed_vs_ZINC250k.png",
+      "pixels": [
+        4320,
+        3480
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "file": "FigSCS1_each_seed_vs_ZINC250k.tiff",
+      "pixels": [
+        4320,
+        3480
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "file": "FigSCS2_density_similarity_novelty.png",
+      "pixels": [
+        4320,
+        3600
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "file": "FigSCS2_density_similarity_novelty.tiff",
+      "pixels": [
+        4320,
+        3600
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "file": "AIEMG_ZINC250k_chemical_space.pdf",
+      "pages": 3,
+      "fonts": [
+        "/DMOOMY+TimesNewRomanPS-BoldMT",
+        "/DMOOMY+TimesNewRomanPSMT"
+      ],
+      "all_fonts_embedded": true,
+      "text_within_page": true
+    },
+    {
+      "file": "FigCS1_all_generated_vs_ZINC250k.pdf",
+      "pages": 1,
+      "fonts": [
+        "/DMOOMY+TimesNewRomanPS-BoldMT",
+        "/DMOOMY+TimesNewRomanPSMT"
+      ],
+      "all_fonts_embedded": true,
+      "text_within_page": true
+    },
+    {
+      "file": "FigSCS1_each_seed_vs_ZINC250k.pdf",
+      "pages": 1,
+      "fonts": [
+        "/DMOOMY+TimesNewRomanPS-BoldMT",
+        "/DMOOMY+TimesNewRomanPSMT"
+      ],
+      "all_fonts_embedded": true,
+      "text_within_page": true
+    },
+    {
+      "file": "FigSCS2_density_similarity_novelty.pdf",
+      "pages": 1,
+      "fonts": [
+        "/DMOOMY+TimesNewRomanPS-BoldMT",
+        "/DMOOMY+TimesNewRomanPSMT"
+      ],
+      "all_fonts_embedded": true,
+      "text_within_page": true
+    }
+  ],
+  "source_files_unchanged": true,
+  "all_molecules_exported": true,
+  "all_graphics_checks_passed": true
+}

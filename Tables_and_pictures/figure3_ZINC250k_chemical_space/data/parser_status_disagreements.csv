@@ -1,0 +1,7 @@
+﻿seed,molecule_id,status,smiles,vina_calls,final_eligible
+42,1318,invalid_smiles,N/C([O-])=C/[ClH]C(=O)CN1CCN(C(=O)c2ccncc2)CC1,900,False
+42,1455,invalid_smiles,O=C1C(Cl)=C([O-])/C1=C\c1cccc(C#Cl)c1,992,False
+42,1752,invalid_smiles,O[C@@H](CCl(c1ccccc1)c1ccccc1)c1ccco1,1179,False
+42,2472,invalid_smiles,O[C@H](Cc1n[nH]c2c1CCCCC2)C[ClH](F)(F)F,1663,False
+42,2606,invalid_smiles,C[NH+]1CCNC[C@@H]1CCl(C)C,1748,False
+123,2115,invalid_smiles,Nn1c(Cl)c(O)c(Cl)cc1=[N+]=[ClH],1471,False
