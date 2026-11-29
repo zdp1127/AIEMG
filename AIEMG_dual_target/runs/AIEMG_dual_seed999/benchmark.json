@@ -1,0 +1,187 @@
+{
+  "protocol": "canonical-isomeric-no-tautomer-or-salt-change; official-SA; Morgan-r2-2048-no-added-H; exclude-empty-scaffold",
+  "filters": {
+    "sa_max": 6,
+    "tox_lt": 0.7,
+    "toxicity_enabled": true,
+    "ring_max": 8
+  },
+  "novelty_reference": null,
+  "training_reference_sha256": null,
+  "target_order": [
+    "EGFR",
+    "HER2"
+  ],
+  "ranking": "ascending_mean_raw_EGFR_HER2",
+  "experiment_signature": "fdb105865cf6ddc4af11a3e10055b410618ae1d8431083c397295b4d8da80bdd",
+  "experiment_identity": {
+    "config": {
+      "isLoadTree": false,
+      "rnnModelFile": "model_AIEMG.h5",
+      "time_budget_seconds": 846000,
+      "max_iterations": 200000,
+      "max_no_progress": 1000,
+      "metrics_interval": 100,
+      "max_ring_size": 8,
+      "isUseeToxPred": true,
+      "saThreshold": 6,
+      "toxThreshold": 0.7,
+      "ucb_exploration_constant": 1.2,
+      "visit_penalty_coefficient": 0.01,
+      "reward": "linear",
+      "enable_activity_cliff": true,
+      "enable_ier": true,
+      "disable_acr_component": false,
+      "acs_docking_weight": 0.8,
+      "acs_acr_weight": 0.2,
+      "activity_cliff_alpha1": 0.5,
+      "activity_cliff_alpha2": 2.0,
+      "ier_alpha": 0.5,
+      "ier_gamma": 0.3,
+      "ier_k_neighbors": 5,
+      "ier_h_max": 100,
+      "ier_tau_rep": 0.85,
+      "vina_exhaustiveness": 8,
+      "vina_num_modes": 9,
+      "docking_timeout_sec": 600,
+      "cvt_timeout_sec": 300,
+      "vina_cpu": 1,
+      "docking_budget": 4000,
+      "sa_normalization": "unit_interval",
+      "comparison_profile": "shared_qed_sa_vina_dual_v1",
+      "parameter_selection": "Single-target settings transferred without new performance tuning; EGFR/HER2 mean-raw aggregation; declared terminal/retry/aggregation repairs.",
+      "dual_docking_aggregation": "mean_raw_then_transform",
+      "docking_budget_unit": "actual_vina_processes_total",
+      "docking_budget_per_target": 2000,
+      "max_evaluation_attempts_per_molecule": 2,
+      "cliff_memory_size": 1000,
+      "targets": [
+        {
+          "name": "EGFR",
+          "pdb_id": "1M17",
+          "receptor_file": "EGFR.pdbqt",
+          "pocket_file": "EGFR_vina_config.txt"
+        },
+        {
+          "name": "HER2",
+          "pdb_id": "3PP0",
+          "receptor_file": "HER2_3PP0.pdbqt",
+          "pocket_file": "HER2_vina_config.txt"
+        }
+      ]
+    },
+    "targets": [
+      {
+        "name": "EGFR",
+        "pdb_id": "1M17",
+        "receptor_sha256": "4e85bd99c187d258c6def1d13813d63aebd466192a018e1dc6d4a73349f32eee",
+        "pocket_sha256": "a1ae0ad96338638925e49d3cfaca8eacb98f4bef4d8bbe52eddd28266919509a"
+      },
+      {
+        "name": "HER2",
+        "pdb_id": "3PP0",
+        "receptor_sha256": "be48540b5b46a69465aab9bb8b2f354fd4046741ec4d548834b56a89432dcb9d",
+        "pocket_sha256": "a580e09f050019a106824a521081bc951a1898a2989829e13fe7a49c88ceb0e7"
+      }
+    ],
+    "algorithm_version": "2026.10.25-dual-mean-raw-v1",
+    "source_sha256": {
+      "ligand_design/sascorer.py": "5c832d41f1aaa56b1ab6d75e6eeae1f0782b493110a0d59e36271222ebe3b73f",
+      "ligand_design/mcts_ligand.py": "65e39c49e9e2b118a3c6008152018b7176ccc43c6d17566ea99b6217bc9c70fb",
+      "ligand_design/make_smile.py": "a4814f399564e866bd5615daa06c683ef39e5690ad3dd949d355d196f3b52d19",
+      "ligand_design/dual_docking.py": "623e795e82c07350969fc4cdb49eefc756b976b5787e46c43678d7a2442df275",
+      "ligand_design/docking.py": "76ada4119a78e513dec913934bc6884199e38c9d4077f65f488c6ee776b38159",
+      "ligand_design/activity_cliff.py": "30331f6baf502f400d4a1716a46445a778b4efc3ed6322a4b4376fe04ceae837",
+      "ligand_design/search_core.py": "8993a74cde64bc2578b0a997bd2333325278d277945530fd31445e75968ce7a6",
+      "ligand_design/add_node_type.py": "e3ebf899d718db432d86ae0afd028a70f71dbecc72b4f439bfd0458c6f0f6bb4",
+      "ligand_design/__init__.py": "574c8f24156a37f1bfa91e0530aa33dc3bcd50ae37806b8c468fdbdf5e95e95a",
+      "ligand_design/load_model.py": "a131871ca2b947c1a899ad66182973b6edb5b7f210f4fce7df2c2a19acb635ac",
+      "ligand_design/ier_evaluator.py": "a93d02547d05137dcdda49fa7f35826461eb0a268695ba2869b473767bff5920",
+      "ligand_design/dual_protocol.py": "a9e2ee77e28335381f62d5aa8fda6fd9f6df7cbcad8a0770d577d713add0f63f",
+      "ligand_design/chemistry.py": "f99f989ca68a669f9a7612bb80f854c96167a78be480a9c28144eca94b437eed",
+      "analyze/evaluate_benchmarks.py": "131653071144c25df4295168dfbfbbf04f87e84d7fec6f4e950bfa294aa8b01d",
+      "analyze/__init__.py": "f33f1ea01f137d53cf939b46382d953f93b818bb0c2834b5a4cdeaa7b4390948"
+    },
+    "model_sha256": "c48c8821f08be35d925d8fd87ec038ccda7f4cf3f5654e93da4c8068a0c479a3",
+    "vocab_sha256": "c0f5328261b552979d0afca5c5b7d000489ed81447f369d2fbb7655809c1439b",
+    "evaluation_assets_sha256": {
+      "fpscores.pkl.gz": "10dcef9340c873e7b987924461b0af5365eb8dd96be607203debe8ddf80c1e73",
+      "etoxpred_best_model.joblib": "792cce50db528a20c9769842a0efac26aa9a77e5e04ba76819ee500a78d29566"
+    },
+    "executable_sha256": {
+      "vina": "d08893d2c807bc880a71f82efb775c36b5a43e4bdbc89202b60c956f09d5cb57",
+      "obabel": "63ee37aae25bf0f7057b89b1cf9671b825e3a2ecb70dad9db578449b5d50890e"
+    },
+    "versions": {
+      "numpy": "1.21.5",
+      "rdkit": "2021.03.1",
+      "tensorflow": "2.9.1",
+      "pygmo": "2.9",
+      "networkx": "2.6.3"
+    }
+  },
+  "rejected": {
+    "toxicity_filtered": 339,
+    "invalid_smiles": 540,
+    "dual_incomplete": 79,
+    "ring_filtered": 22,
+    "final_filter": 11,
+    "conversion_timeout": 2,
+    "incomplete_sequence": 2,
+    "property_error": 1,
+    "retry_exhausted": 1
+  },
+  "top_k": [
+    {
+      "method": "AIEMG-dual",
+      "seed": 999,
+      "k": 48,
+      "available": 1910,
+      "selected": 48,
+      "complete": true,
+      "docking_mean": -10.432291666666666,
+      "docking_EGFR_mean": -9.535416666666666,
+      "docking_HER2_mean": -11.329166666666667,
+      "qed_mean": 0.5699244504771276,
+      "sa_mean": 3.011606896492093,
+      "intdiv": 0.8668572960861902,
+      "unique_scaffolds": 48,
+      "acyclic_count": 0,
+      "training_novelty": null
+    },
+    {
+      "method": "AIEMG-dual",
+      "seed": 999,
+      "k": 96,
+      "available": 1910,
+      "selected": 96,
+      "complete": true,
+      "docking_mean": -10.15625,
+      "docking_EGFR_mean": -9.338541666666666,
+      "docking_HER2_mean": -10.973958333333334,
+      "qed_mean": 0.6089752422551459,
+      "sa_mean": 3.0457593547297623,
+      "intdiv": 0.8661146365076056,
+      "unique_scaffolds": 96,
+      "acyclic_count": 0,
+      "training_novelty": null
+    },
+    {
+      "method": "AIEMG-dual",
+      "seed": 999,
+      "k": 384,
+      "available": 1910,
+      "selected": 384,
+      "complete": true,
+      "docking_mean": -9.553776041666667,
+      "docking_EGFR_mean": -8.8234375,
+      "docking_HER2_mean": -10.284114583333333,
+      "qed_mean": 0.6524659836061953,
+      "sa_mean": 3.1061438458953594,
+      "intdiv": 0.8715913416363332,
+      "unique_scaffolds": 383,
+      "acyclic_count": 0,
+      "training_novelty": null
+    }
+  ]
+}

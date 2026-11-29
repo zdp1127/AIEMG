@@ -1,0 +1,68 @@
+{
+  "step": 3183,
+  "elapsed_seconds": 213399.68051296403,
+  "attempts": 3183,
+  "qualified_visits": 1971,
+  "unique_qualified": 1971,
+  "docking_started": 4000,
+  "docking_successful": 3942,
+  "docking_failed": 58,
+  "pareto_size": 201,
+  "hypervolume": 0.3577649859034777,
+  "intdiv": 0.8795641187878758,
+  "diversity_status": "ok",
+  "training_novelty": null,
+  "novelty_status": "not_evaluated_use_benchmark_pipeline",
+  "ier_mean": 0.7867762460085562,
+  "ier_std": 0.03809006115176351,
+  "stop_reason": "docking_budget",
+  "status_counts": {
+    "ok": 1971,
+    "toxicity_filtered": 487,
+    "invalid_smiles": 668,
+    "dual_incomplete": 29,
+    "ring_filtered": 25,
+    "incomplete_sequence": 1,
+    "retry_exhausted": 2
+  },
+  "budget": {
+    "limit": 4000,
+    "started": 4000,
+    "successful": 3942,
+    "failed": 58,
+    "launch_failures": 0
+  },
+  "objective_names": [
+    "docking_EGFR",
+    "docking_HER2",
+    "QED",
+    "IER_affine",
+    "SA",
+    "ACS"
+  ],
+  "score_policy": "first_successful_canonical_snapshot_frozen",
+  "reward_policy": "scalar_marginal_hypervolume",
+  "resume_supported": false,
+  "algorithm_version": "2026.10.25-dual-mean-raw-v1",
+  "target_order": [
+    "EGFR",
+    "HER2"
+  ],
+  "docking_budget_unit": "actual_vina_processes_total",
+  "per_target_budget": {
+    "EGFR": {
+      "limit": 2000,
+      "started": 2000,
+      "successful": 1971,
+      "failed": 29,
+      "launch_failures": 0
+    },
+    "HER2": {
+      "limit": 2000,
+      "started": 2000,
+      "successful": 1971,
+      "failed": 29,
+      "launch_failures": 0
+    }
+  }
+}
