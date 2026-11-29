@@ -1,0 +1,22 @@
+{
+  "version": "aiemg-legacy-v1",
+  "maxlen": 82,
+  "vocab_size": 64,
+  "bos_id": 1,
+  "eos_id": 0,
+  "pad_id": 0,
+  "vocab_sha256": "c0f5328261b552979d0afca5c5b7d000489ed81447f369d2fbb7655809c1439b",
+  "provenance": {
+    "kind": "legacy_reconstruction",
+    "original_tokenizer_sha256": "86f5b4bc8185cdb3341355452d5c4fa74a0fb6be5c97470a8c99b9efb24e68e8",
+    "original_corpus_sha256": "c10029a02b531743be5a1eb6ea17833f24c4427a4c5b8660df518fe9b0a4471e",
+    "rows": 249456,
+    "token_and_sequence_equivalence": true,
+    "original_checkpoint_hash_match": true,
+    "limitation": "Reconstructed from the unchanged shipped corpus and original tokenizer. No original training-time vocabulary manifest was supplied; this is not independent proof of the historical training order."
+  },
+  "model_file": "model_AIEMG.h5",
+  "model_sha256": "c48c8821f08be35d925d8fd87ec038ccda7f4cf3f5654e93da4c8068a0c479a3",
+  "architecture_sha256": "34e7c323bef2c02772547295dcafac96ed244541f7b76545d4dc5471efbeb499",
+  "corpus_sha256": "c10029a02b531743be5a1eb6ea17833f24c4427a4c5b8660df518fe9b0a4471e"
+}

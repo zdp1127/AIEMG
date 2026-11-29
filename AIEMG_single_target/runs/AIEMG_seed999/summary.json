@@ -1,0 +1,45 @@
+{
+  "step": 2868,
+  "elapsed_seconds": 107541.27347826282,
+  "attempts": 2868,
+  "qualified_visits": 1951,
+  "unique_qualified": 727,
+  "docking_started": 2000,
+  "docking_successful": 1949,
+  "docking_failed": 51,
+  "pareto_size": 175,
+  "hypervolume": 0.3317789733411114,
+  "intdiv": 0.8780368223639329,
+  "diversity_status": "ok",
+  "training_novelty": null,
+  "novelty_status": "not_evaluated_use_benchmark_pipeline",
+  "ier_mean": 0.7795617792037635,
+  "ier_std": 0.03992564215901266,
+  "stop_reason": "docking_budget",
+  "status_counts": {
+    "ok": 1951,
+    "toxicity_filtered": 330,
+    "invalid_smiles": 503,
+    "ring_filtered": 29,
+    "process_error": 51,
+    "incomplete_sequence": 3,
+    "conversion_timeout": 1
+  },
+  "budget": {
+    "limit": 2000,
+    "started": 2000,
+    "successful": 1949,
+    "failed": 51,
+    "launch_failures": 0
+  },
+  "objective_names": [
+    "docking",
+    "QED",
+    "IER_affine",
+    "SA",
+    "ACS"
+  ],
+  "score_policy": "first_successful_canonical_snapshot_frozen",
+  "reward_policy": "scalar_marginal_hypervolume",
+  "resume_supported": true
+}

@@ -1,0 +1,68 @@
+{
+  "protocol": "canonical-isomeric-no-tautomer-or-salt-change; official-SA; Morgan-r2-2048-no-added-H; exclude-empty-scaffold",
+  "filters": {
+    "sa_max": 6,
+    "tox_lt": 0.7,
+    "toxicity_enabled": true,
+    "ring_max": 8
+  },
+  "novelty_reference": null,
+  "training_reference_sha256": null,
+  "rejected": {
+    "toxicity_filtered": 518,
+    "invalid_smiles": 636,
+    "ring_filtered": 31,
+    "process_error": 44,
+    "final_filter": 10,
+    "conversion_timeout": 1,
+    "incomplete_sequence": 2,
+    "duplicate": 1
+  },
+  "top_k": [
+    {
+      "method": "AIEMG",
+      "seed": 333,
+      "k": 48,
+      "available": 1945,
+      "selected": 48,
+      "complete": true,
+      "docking_mean": -10.197916666666666,
+      "qed_mean": 0.5035384255749236,
+      "sa_mean": 3.33695904623315,
+      "intdiv": 0.8772895524094432,
+      "unique_scaffolds": 48,
+      "acyclic_count": 0,
+      "training_novelty": null
+    },
+    {
+      "method": "AIEMG",
+      "seed": 333,
+      "k": 96,
+      "available": 1945,
+      "selected": 96,
+      "complete": true,
+      "docking_mean": -9.84375,
+      "qed_mean": 0.5227727192679004,
+      "sa_mean": 3.3469445419670905,
+      "intdiv": 0.8808306441754311,
+      "unique_scaffolds": 96,
+      "acyclic_count": 0,
+      "training_novelty": null
+    },
+    {
+      "method": "AIEMG",
+      "seed": 333,
+      "k": 384,
+      "available": 1945,
+      "selected": 384,
+      "complete": true,
+      "docking_mean": -9.088541666666666,
+      "qed_mean": 0.6090519068562467,
+      "sa_mean": 3.277430013074915,
+      "intdiv": 0.880625637939106,
+      "unique_scaffolds": 384,
+      "acyclic_count": 0,
+      "training_novelty": null
+    }
+  ]
+}

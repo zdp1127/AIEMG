@@ -1,0 +1,7 @@
+step,elapsed_seconds,attempts,qualified_visits,unique_qualified,docking_started,docking_successful,docking_failed,pareto_size,hypervolume,intdiv,diversity_status,training_novelty,novelty_status,ier_mean,ier_std,stop_reason
+1,63.880603386089206,1,1,1,1,1,0,1,0.19185687670184814,,insufficient_molecules,,not_evaluated_use_benchmark_pipeline,1.0,,
+2,111.85347132291645,2,2,2,2,2,0,2,0.21498455837884606,0.8904109589041096,ok,,not_evaluated_use_benchmark_pipeline,0.9452054794520548,0.07749115410263534,
+2,111.85530187375844,2,2,2,2,2,0,2,0.21498455837884606,0.8904109589041096,ok,,not_evaluated_use_benchmark_pipeline,0.9452054794520548,0.07749115410263534,interrupted
+3,275.5559190157801,3,3,3,3,3,0,3,0.23943166936020588,0.8772039290204865,ok,,not_evaluated_use_benchmark_pipeline,0.9180941981716252,0.07216303901637529,
+4,329.7677932502702,4,4,4,4,4,0,4,0.26967911237485037,0.8628035199758876,ok,,not_evaluated_use_benchmark_pipeline,0.8956484347554039,0.07407373791072766,
+4,329.7715549208224,4,4,4,4,4,0,4,0.26967911237485037,0.8628035199758876,ok,,not_evaluated_use_benchmark_pipeline,0.8956484347554039,0.07407373791072766,docking_budget

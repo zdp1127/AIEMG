@@ -1,0 +1,59 @@
+{
+  "protocol": "canonical-isomeric-no-tautomer-or-salt-change; official-SA; Morgan-r2-2048-no-added-H; exclude-empty-scaffold",
+  "filters": {
+    "sa_max": 6,
+    "tox_lt": 0.7,
+    "toxicity_enabled": true,
+    "ring_max": 8
+  },
+  "novelty_reference": null,
+  "training_reference_sha256": null,
+  "rejected": {},
+  "top_k": [
+    {
+      "method": "AIEMG",
+      "seed": 42,
+      "k": 48,
+      "available": 4,
+      "selected": 4,
+      "complete": false,
+      "docking_mean": -8.05,
+      "qed_mean": 0.7447133449141012,
+      "sa_mean": 2.4975612863279943,
+      "intdiv": 0.8628035199758873,
+      "unique_scaffolds": 4,
+      "acyclic_count": 0,
+      "training_novelty": null
+    },
+    {
+      "method": "AIEMG",
+      "seed": 42,
+      "k": 96,
+      "available": 4,
+      "selected": 4,
+      "complete": false,
+      "docking_mean": -8.05,
+      "qed_mean": 0.7447133449141012,
+      "sa_mean": 2.4975612863279943,
+      "intdiv": 0.8628035199758873,
+      "unique_scaffolds": 4,
+      "acyclic_count": 0,
+      "training_novelty": null
+    },
+    {
+      "method": "AIEMG",
+      "seed": 42,
+      "k": 384,
+      "available": 4,
+      "selected": 4,
+      "complete": false,
+      "docking_mean": -8.05,
+      "qed_mean": 0.7447133449141012,
+      "sa_mean": 2.4975612863279943,
+      "intdiv": 0.8628035199758873,
+      "unique_scaffolds": 4,
+      "acyclic_count": 0,
+      "training_novelty": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "step": 4,
+  "elapsed_seconds": 329.7715549208224,
+  "attempts": 4,
+  "qualified_visits": 4,
+  "unique_qualified": 4,
+  "docking_started": 4,
+  "docking_successful": 4,
+  "docking_failed": 0,
+  "pareto_size": 4,
+  "hypervolume": 0.26967911237485037,
+  "intdiv": 0.8628035199758876,
+  "diversity_status": "ok",
+  "training_novelty": null,
+  "novelty_status": "not_evaluated_use_benchmark_pipeline",
+  "ier_mean": 0.8956484347554039,
+  "ier_std": 0.07407373791072766,
+  "stop_reason": "docking_budget",
+  "status_counts": {
+    "ok": 4
+  },
+  "budget": {
+    "limit": 4,
+    "started": 4,
+    "successful": 4,
+    "failed": 0,
+    "launch_failures": 0
+  },
+  "objective_names": [
+    "docking",
+    "QED",
+    "IER_affine",
+    "SA",
+    "ACS"
+  ],
+  "score_policy": "first_successful_canonical_snapshot_frozen",
+  "reward_policy": "scalar_marginal_hypervolume",
+  "resume_supported": true
+}
